@@ -9,3 +9,7 @@ This is a simple Python program that measures how fast a user types a given sent
 
 ### Technology
 Python
+
+### Author
+Raja Sherina T
+CSE Dept
